@@ -73,3 +73,10 @@ uses that fixture.
 It allows non-programmers to add or modify test cases
 using external CSV or JSON files without changing
 the Python test code.
+
+## Learning Summary
+
+This lab focused on parameterizing test cases,
+combining multiple input values, assigning custom
+test IDs, using parameterized fixtures, and loading
+external test data from CSV and JSON files.
