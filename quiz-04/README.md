@@ -54,3 +54,10 @@ created for every test.
 A factory fixture returns a function so tests can
 create multiple objects with different parameters
 based on their individual requirements.
+
+## Learning Summary
+
+This lab focused on creating reusable fixtures, managing
+setup and teardown, controlling fixture scopes, sharing
+fixtures through conftest.py, and using factory fixtures
+to generate customized test data.
