@@ -1,8 +1,13 @@
+# Python cache
 __pycache__/
 .pytest_cache/
 *.pyc
+
+# Virtual environments
 venv/
 .venv/
+
+# Coverage reports
 .coverage
 .coverage.*
 htmlcov/
