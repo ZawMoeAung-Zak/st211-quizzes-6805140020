@@ -53,6 +53,8 @@ checks the expected result.
 Use `pytest.raises()` with the expected exception type
 to verify that the function raises the correct exception.
 
-## Conclusion
+## Learning Summary
 
-This lab helped me understand how to write automated tests, verify expected results, and test exceptions using pytest.
+This lab introduced automated testing fundamentals,
+basic assertions, exception testing, and the
+Arrange-Act-Assert pattern using pytest.
