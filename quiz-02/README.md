@@ -69,6 +69,9 @@ Positive testing checks whether valid inputs produce
 the expected results. Negative testing checks whether
 invalid inputs are correctly rejected or handled.
 
-## Conclusion
+## Learning Summary
 
-This lab demonstrates how to write focused, readable, and effective automated tests using pytest.
+This lab focused on writing clear and independent test
+cases, applying boundary value analysis, and using
+positive and negative testing techniques to improve
+software reliability.
