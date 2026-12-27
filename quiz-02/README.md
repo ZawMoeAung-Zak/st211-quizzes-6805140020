@@ -49,6 +49,26 @@ This lab focuses on writing effective automated test cases using Python and pyte
 
 The dependent tests intentionally demonstrate poor test design and may fail when executed individually.
 
+## Review Questions and Answers
+
+### 1. Why must tests be independent of each other?
+
+Tests must be independent so they can run individually
+or in any order without affecting each other's results.
+This makes testing more reliable and repeatable.
+
+### 2. A function accepts scores 0-100. What boundary values should you test?
+
+The boundary values are -1, 0, 1, 99, 100, and 101.
+These values check the valid limits and whether values
+outside the accepted range are correctly rejected.
+
+### 3. What is the difference between positive and negative testing?
+
+Positive testing checks whether valid inputs produce
+the expected results. Negative testing checks whether
+invalid inputs are correctly rejected or handled.
+
 ## Conclusion
 
 This lab demonstrates how to write focused, readable, and effective automated tests using pytest.

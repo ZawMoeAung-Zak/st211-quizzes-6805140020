@@ -46,3 +46,30 @@ python -m pytest -v
 
 The expected failure is intentional and demonstrates
 the use of pytest.mark.xfail.
+
+## Review Questions and Answers
+
+### 1. If you stack parametrize with 3 values and 4 values, how many tests run?
+
+A total of 12 tests run (3 x 4) because every value
+from the first parameter set is combined with every
+value from the second parameter set.
+
+### 2. Why add custom IDs to parameterized cases?
+
+Custom IDs make test results easier to read and help
+identify which specific test case failed without
+having to look up its input values.
+
+### 3. What is the difference between @pytest.mark.parametrize on a test and fixture(params=...) on a fixture?
+
+@pytest.mark.parametrize applies multiple inputs to
+a specific test function. A parameterized fixture
+provides multiple configurations to every test that
+uses that fixture.
+
+### 4. What advantage does data-driven testing give a non-programmer on the QA team?
+
+It allows non-programmers to add or modify test cases
+using external CSV or JSON files without changing
+the Python test code.

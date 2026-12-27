@@ -35,6 +35,24 @@ python -m pytest -v
 - Passed: 12
 - Failed: 0
 
+## Review Questions and Answers
+
+### 1. What naming rule must a test function follow for pytest to find it?
+
+The function name must start with `test_` so pytest can
+automatically discover and execute it.
+
+### 2. What does the AAA pattern stand for?
+
+AAA stands for Arrange, Act, and Assert. Arrange prepares
+the test data, Act executes the function, and Assert
+checks the expected result.
+
+### 3. How do you test that a function correctly raises an exception?
+
+Use `pytest.raises()` with the expected exception type
+to verify that the function raises the correct exception.
+
 ## Conclusion
 
 This lab helped me understand how to write automated tests, verify expected results, and test exceptions using pytest.

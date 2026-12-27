@@ -33,3 +33,24 @@ python -m pytest -v
 
 ## Test Results
 - 22 passed
+
+## Review Questions and Answers
+
+### 1. What goes before yield vs after yield in a fixture?
+
+Code before yield performs the setup and prepares
+resources for the test. Code after yield performs
+the teardown and cleans up resources after the test.
+
+### 2. When would you use scope="session" instead of the default?
+
+Session scope is useful when an expensive resource,
+such as a database connection, needs to be shared
+across the entire test session instead of being
+created for every test.
+
+### 3. Why does a factory fixture return a function instead of an object?
+
+A factory fixture returns a function so tests can
+create multiple objects with different parameters
+based on their individual requirements.

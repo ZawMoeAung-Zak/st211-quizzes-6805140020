@@ -39,3 +39,24 @@ and pytest configuration.
 
 The skipped and expected failure tests are intentional
 examples demonstrating pytest features.
+
+## Review Questions and Answers
+
+### 1. Why use pytest.approx when comparing floats?
+
+Floating-point calculations can produce small rounding
+errors. Using pytest.approx allows us to compare values
+within an acceptable tolerance instead of requiring
+exact equality.
+
+### 2. What is the difference between skip and xfail?
+
+Skip prevents a test from running, while xfail marks
+a test that is expected to fail. If an xfail test
+unexpectedly passes, pytest reports it as XPASS.
+
+### 3. What does --strict-markers protect against?
+
+The --strict-markers option prevents the use of unknown
+or undeclared markers. It helps detect spelling mistakes
+and incorrect marker names.
