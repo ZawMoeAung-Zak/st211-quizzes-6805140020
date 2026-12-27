@@ -60,3 +60,9 @@ unexpectedly passes, pytest reports it as XPASS.
 The --strict-markers option prevents the use of unknown
 or undeclared markers. It helps detect spelling mistakes
 and incorrect marker names.
+
+## Learning Summary
+
+This lab focused on using different assertion techniques,
+organizing tests into classes, applying pytest markers,
+and managing skipped tests and expected failures.
