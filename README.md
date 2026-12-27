@@ -2,9 +2,8 @@
 
 ## Student Information
 
-- **Name:** Zaw Moe Aung
+- **Student Name:** Zaw Moe Aung
 - **Student ID:** 6805140020
-- **University:** Siam University
 - **Course:** 192-211 Automated Software Testing
 
 ## Repository Overview
@@ -12,8 +11,9 @@
 This repository contains my laboratory exercises and
 assignments for the Automated Software Testing course.
 
-The exercises demonstrate software testing techniques
-using Python, pytest, unittest.mock, and pytest-cov.
+The purpose of this repository is to demonstrate my
+understanding of software testing principles and develop
+practical automated testing skills using Python.
 
 ## Laboratory Exercises
 
@@ -40,20 +40,60 @@ using Python, pytest, unittest.mock, and pytest-cov.
 - Visual Studio Code
 - Git and GitHub
 
-## Running Tests
+## Getting Started
 
-Navigate to the corresponding lab directory.
+### 1. Clone the repository
 
-For example:
+```bash
+git clone https://github.com/ZawMoeAung-Zak/st211-quizzes-6805140020.git
+cd st211-quizzes-6805140020
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the virtual environment
+
+Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+macOS / Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+### 4. Navigate to the desired lab
+
+For example, to run Lab 01:
 
 ```bash
 cd quiz-01
+```
+
+Replace `quiz-01` with the corresponding lab directory
+(`quiz-01` to `quiz-07`) when running other labs.
+
+### 5. Install dependencies
+
+```bash
 python -m pip install -r requirements.txt
+```
+
+### 6. Run the tests
+
+```bash
 python -m pytest -v
 ```
 
-Each lab contains its own source code, test files,
-documentation, review questions, and learning summary.
+Refer to each lab's README for specific testing
+instructions, test results, and coverage commands.
 
 ## Learning Outcomes
 
@@ -64,3 +104,14 @@ documentation, review questions, and learning summary.
 - Applying parameterized and data-driven testing.
 - Using mock objects and test doubles.
 - Measuring code coverage and evaluating test quality.
+- Improving software reliability through automated testing.
+
+## Learning Summary
+
+Through these laboratory exercises, I developed practical
+experience in writing, organizing, and executing automated
+tests using Python.
+
+Each lab demonstrates different testing techniques and
+includes test files, documentation, review questions,
+and learning summaries.
