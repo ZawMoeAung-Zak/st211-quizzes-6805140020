@@ -79,3 +79,10 @@ helps prevent this problem.
 The actual code being tested should not be mocked
 because doing so would prevent the test from verifying
 its real behavior.
+
+## Learning Summary
+
+This lab focused on using mock objects, replacing
+external dependencies, patching functions and methods,
+verifying mock interactions, and simulating exceptions
+and side effects to test software in isolation.
